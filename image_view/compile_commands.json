@@ -1,0 +1,14 @@
+[
+{
+  "directory": "D:/ran/code/C++/test3/out/build/Clang 21.1.0 x86_64-pc-windows-msvc",
+  "command": "D:\\ran\\Industrial-software\\LLVM\\bin\\clang++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -I\"D:/ran/code/C++/test3/out/build/Clang 21.1.0 x86_64-pc-windows-msvc/hello_widget_autogen/include\" -isystem D:/ran/Industrial-software/qt/6.11.1/msvc2022_64/include/QtWidgets -isystem D:/ran/Industrial-software/qt/6.11.1/msvc2022_64/include -isystem D:/ran/Industrial-software/qt/6.11.1/msvc2022_64/include/QtCore -isystem D:/ran/Industrial-software/qt/6.11.1/msvc2022_64/mkspecs/win32-msvc -isystem D:/ran/Industrial-software/qt/6.11.1/msvc2022_64/include/QtGui -O0 -g -Xclang -gcodeview -std=gnu++17 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -o CMakeFiles\\hello_widget.dir\\hello_widget_autogen\\mocs_compilation.cpp.obj -c \"D:\\ran\\code\\C++\\test3\\out\\build\\Clang 21.1.0 x86_64-pc-windows-msvc\\hello_widget_autogen\\mocs_compilation.cpp\"",
+  "file": "D:/ran/code/C++/test3/out/build/Clang 21.1.0 x86_64-pc-windows-msvc/hello_widget_autogen/mocs_compilation.cpp",
+  "output": "D:/ran/code/C++/test3/out/build/Clang 21.1.0 x86_64-pc-windows-msvc/CMakeFiles/hello_widget.dir/hello_widget_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "D:/ran/code/C++/test3/out/build/Clang 21.1.0 x86_64-pc-windows-msvc",
+  "command": "D:\\ran\\Industrial-software\\LLVM\\bin\\clang++.exe -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -I\"D:/ran/code/C++/test3/out/build/Clang 21.1.0 x86_64-pc-windows-msvc/hello_widget_autogen/include\" -isystem D:/ran/Industrial-software/qt/6.11.1/msvc2022_64/include/QtWidgets -isystem D:/ran/Industrial-software/qt/6.11.1/msvc2022_64/include -isystem D:/ran/Industrial-software/qt/6.11.1/msvc2022_64/include/QtCore -isystem D:/ran/Industrial-software/qt/6.11.1/msvc2022_64/mkspecs/win32-msvc -isystem D:/ran/Industrial-software/qt/6.11.1/msvc2022_64/include/QtGui -O0 -g -Xclang -gcodeview -std=gnu++17 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -o CMakeFiles\\hello_widget.dir\\main.cpp.obj -c D:\\ran\\code\\C++\\test3\\main.cpp",
+  "file": "D:/ran/code/C++/test3/main.cpp",
+  "output": "D:/ran/code/C++/test3/out/build/Clang 21.1.0 x86_64-pc-windows-msvc/CMakeFiles/hello_widget.dir/main.cpp.obj"
+}
+]

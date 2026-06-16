@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p d:/ran/code/C++/password-manager)"
+    ],
+    "additionalDirectories": [
+      "d:\\ran\\code\\C++"
+    ]
+  }
+}

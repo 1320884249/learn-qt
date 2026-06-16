@@ -1,0 +1,18 @@
+{
+    "version": 8,
+    "configurePresets": [
+        {
+            "name": "Clang 21.1.0 x86_64-pc-windows-msvc",
+            "generator": "Ninja",
+            "displayName": "Clang 21.1.0 x86_64-pc-windows-msvc",
+            "description": "正在使用编译器: C = D:\\ran\\Industrial-software\\LLVM\\bin\\clang.exe, CXX = D:\\ran\\Industrial-software\\LLVM\\bin\\clang++.exe",
+            "binaryDir": "${sourceDir}/out/build/${presetName}",
+            "cacheVariables": {
+                "CMAKE_INSTALL_PREFIX": "${sourceDir}/out/install/${presetName}",
+                "CMAKE_C_COMPILER": "D:/ran/Industrial-software/LLVM/bin/clang.exe",
+                "CMAKE_CXX_COMPILER": "D:/ran/Industrial-software/LLVM/bin/clang++.exe",
+                "CMAKE_BUILD_TYPE": "Debug"
+            }
+        }
+    ]
+}
